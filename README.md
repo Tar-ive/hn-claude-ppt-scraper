@@ -60,8 +60,9 @@ python filter_results.py --in hn_queries.json --out hn_powerpoint.json --mode ll
 |---|---|---|---|---|
 | https://news.ycombinator.com/item?id=50644420 | https://github.com/editide/pintura | 2026-11-25T16:47:29Z | no | regex |
 | https://news.ycombinator.com/item?id=50667771 | https://www.business-standard.com/immigration/ibm-ends-us-visa-sponsorship-india-workers-face-80-pay-cut-or-job-loss-126112600191_1.html | 2026-11-27T15:05:17Z | no | regex |
+| https://news.ycombinator.com/item?id=50610398 | https://restofworld.org/2026/ibm-consulting-ends-us-visa-green-card-sponsorship/ | 2026-11-23T11:44:14Z | no | regex |
 
-_Last updated: 2026-11-28T01:58:07.700178Z_
+_Last updated: 2026-11-29T00:36:15.084530Z_
 <!-- HN_TABLE_END -->
 
 ## GitHub Actions
