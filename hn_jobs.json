@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-11-30T21:28:21.252133Z",
+  "generated_at": "2026-12-03T11:32:56.481070Z",
   "count": 30,
   "results": [
+    {
+      "id": "50741799",
+      "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
+      "url": "https://jiga.io/about-us/",
+      "dt": "2026-12-03T07:00:05",
+      "points": 0,
+      "submitter": null,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50741799",
+      "numComments": 0
+    },
+    {
+      "id": "50727977",
+      "title": "Autostep (YC P26) Is Hiring \u2013 AI/Software Engineering Contractor",
+      "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
+      "dt": "2026-12-02T12:00:58",
+      "points": 0,
+      "submitter": null,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50727977",
+      "numComments": 0
+    },
     {
       "id": "50654353",
       "title": "Head of Software Engineering \u2013 NOX Metals",
@@ -280,26 +300,6 @@
       "points": 0,
       "submitter": null,
       "commentsUrl": "https://news.ycombinator.com/item?id=50074969",
-      "numComments": 0
-    },
-    {
-      "id": "50042330",
-      "title": "Weave (YC W25) is hiring ML, AI, product, & design engineers",
-      "url": "https://jobs.ashbyhq.com/weave-os",
-      "dt": "2026-10-11T12:01:08",
-      "points": 0,
-      "submitter": null,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50042330",
-      "numComments": 0
-    },
-    {
-      "id": "49945904",
-      "title": "RetailReady (YC W24) Is Hiring",
-      "url": "https://www.ycombinator.com/companies/retailready/jobs/bFcgIe4-implementations",
-      "dt": "2026-10-03T17:00:12",
-      "points": 0,
-      "submitter": null,
-      "commentsUrl": "https://news.ycombinator.com/item?id=49945904",
       "numComments": 0
     }
   ]

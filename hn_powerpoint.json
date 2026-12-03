@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-11-30T21:28:24.694708Z",
-  "count": 3,
+  "generated_at": "2026-12-03T11:33:09.730011Z",
+  "count": 5,
   "results": [
+    {
+      "id": "50733633",
+      "title": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane",
+      "url": "https://codefloe.com/yeikoff/pipiti",
+      "points": 6,
+      "submitter": "iglesiastj",
+      "dt": "2026-12-02T18:42:39Z",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50733633",
+      "numComments": 2,
+      "queryName": "claude_powerpoint",
+      "query": "claude powerpoint",
+      "match_mode": "regex",
+      "pptx_present": false
+    },
     {
       "id": "50644420",
       "title": "Show HN: Pintura \u2013 YAML Slides for agents to edit and humans to review",
@@ -13,6 +27,20 @@
       "numComments": 0,
       "queryName": "claude_powerpoint",
       "query": "claude powerpoint",
+      "match_mode": "regex",
+      "pptx_present": false
+    },
+    {
+      "id": "50733633",
+      "title": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane",
+      "url": "https://codefloe.com/yeikoff/pipiti",
+      "points": 6,
+      "submitter": "iglesiastj",
+      "dt": "2026-12-02T18:42:39Z",
+      "commentsUrl": "https://news.ycombinator.com/item?id=50733633",
+      "numComments": 2,
+      "queryName": "claude_powerpoint_skill",
+      "query": "claude powerpoint skill",
       "match_mode": "regex",
       "pptx_present": false
     },
