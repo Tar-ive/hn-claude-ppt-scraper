@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-06T13:27:44.251604Z",
+  "generated_at": "2026-12-06T21:51:58.940840Z",
   "count": 30,
   "results": [
+    {
+      "id": "50785408",
+      "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
+      "url": "https://artie.com/careers",
+      "dt": "2026-12-06T17:04:06",
+      "points": 0,
+      "submitter": null,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50785408",
+      "numComments": 0
+    },
     {
       "id": "50741799",
       "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
@@ -290,16 +300,6 @@
       "points": 0,
       "submitter": null,
       "commentsUrl": "https://news.ycombinator.com/item?id=50078686",
-      "numComments": 0
-    },
-    {
-      "id": "50074969",
-      "title": "Coris (YC S22) Is Hiring Back End Engineer",
-      "url": "https://www.ycombinator.com/companies/coris/jobs/h0nDly8-backend-engineer-ai-native-risk-infrastructure-integrations",
-      "dt": "2026-10-13T17:00:39",
-      "points": 0,
-      "submitter": null,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50074969",
       "numComments": 0
     }
   ]
