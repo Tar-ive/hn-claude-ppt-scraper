@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-07T15:16:40.006518Z",
+  "generated_at": "2026-12-08T04:26:14.080388Z",
   "count": 30,
   "results": [
+    {
+      "id": "50797518",
+      "title": "Converge (YC S23) is hiring a product engineer (NYC)",
+      "url": "https://www.runconverge.com/careers/product-engineer",
+      "dt": "2026-12-07T17:01:25",
+      "points": 0,
+      "submitter": null,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50797518",
+      "numComments": 0
+    },
     {
       "id": "50785408",
       "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
@@ -290,16 +300,6 @@
       "points": 0,
       "submitter": null,
       "commentsUrl": "https://news.ycombinator.com/item?id=50121188",
-      "numComments": 0
-    },
-    {
-      "id": "50078686",
-      "title": "PostEra (YC W20) Is Hiring AI Researchers for Drug Discovery",
-      "url": "https://jobs.lever.co/postera/c7d50a36-db0a-4574-bfe4-8700b74a22c0",
-      "dt": "2026-10-13T21:01:12",
-      "points": 0,
-      "submitter": null,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50078686",
       "numComments": 0
     }
   ]
