@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-12-08T04:26:14.080388Z",
+  "generated_at": "2026-12-08T16:41:51.304606Z",
   "count": 30,
   "results": [
+    {
+      "id": "50807128",
+      "title": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
+      "url": "https://questdb.com/careers/core-database-engineer/",
+      "dt": "2026-12-08T12:02:17",
+      "points": 0,
+      "submitter": null,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50807128",
+      "numComments": 0
+    },
+    {
+      "id": "50805124",
+      "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+      "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+      "dt": "2026-12-08T07:00:38",
+      "points": 0,
+      "submitter": null,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50805124",
+      "numComments": 0
+    },
     {
       "id": "50797518",
       "title": "Converge (YC S23) is hiring a product engineer (NYC)",
@@ -280,26 +300,6 @@
       "points": 0,
       "submitter": null,
       "commentsUrl": "https://news.ycombinator.com/item?id=50132839",
-      "numComments": 0
-    },
-    {
-      "id": "50126774",
-      "title": "Flexport Is Hiring a Biz Ops Leader in Office of CEO",
-      "url": "https://www.flexport.com/company/careers/",
-      "dt": "2026-10-17T01:01:51",
-      "points": 0,
-      "submitter": null,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50126774",
-      "numComments": 0
-    },
-    {
-      "id": "50121188",
-      "title": "Piramidal (YC W24) Is Hiring",
-      "url": "https://job-boards.greenhouse.io/piramidalinc/jobs/4443102009",
-      "dt": "2026-10-16T17:08:55",
-      "points": 0,
-      "submitter": null,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50121188",
       "numComments": 0
     }
   ]

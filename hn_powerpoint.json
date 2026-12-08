@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T04:26:17.596836Z",
-  "count": 5,
+  "generated_at": "2026-12-08T16:41:54.397956Z",
+  "count": 4,
   "results": [
     {
       "id": "50733633",
@@ -53,20 +53,6 @@
       "dt": "2026-11-27T15:05:17Z",
       "commentsUrl": "https://news.ycombinator.com/item?id=50667771",
       "numComments": 1,
-      "queryName": "visa_support",
-      "query": "visa sponsorship",
-      "match_mode": "regex",
-      "pptx_present": false
-    },
-    {
-      "id": "50610398",
-      "title": "The catch in IBM's offer to relocate its U.S.-based immigrant workers",
-      "url": "https://restofworld.org/2026/ibm-consulting-ends-us-visa-green-card-sponsorship/",
-      "points": 2,
-      "submitter": "rdmuser",
-      "dt": "2026-11-23T11:44:14Z",
-      "commentsUrl": "https://news.ycombinator.com/item?id=50610398",
-      "numComments": 0,
       "queryName": "visa_support",
       "query": "visa sponsorship",
       "match_mode": "regex",
