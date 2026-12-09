@@ -63,7 +63,7 @@ python filter_results.py --in hn_queries.json --out hn_powerpoint.json --mode ll
 | https://news.ycombinator.com/item?id=50733633 | https://codefloe.com/yeikoff/pipiti | 2026-12-02T18:42:39Z | no | regex |
 | https://news.ycombinator.com/item?id=50667771 | https://www.business-standard.com/immigration/ibm-ends-us-visa-sponsorship-india-workers-face-80-pay-cut-or-job-loss-126112600191_1.html | 2026-11-27T15:05:17Z | no | regex |
 
-_Last updated: 2026-12-08T16:41:55.264930Z_
+_Last updated: 2026-12-09T16:38:56.415321Z_
 <!-- HN_TABLE_END -->
 
 ## GitHub Actions
