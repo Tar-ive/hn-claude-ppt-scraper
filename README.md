@@ -59,11 +59,9 @@ python filter_results.py --in hn_queries.json --out hn_powerpoint.json --mode ll
 | HN link | App/External link | Posted | PPTX present | Match mode |
 |---|---|---|---|---|
 | https://news.ycombinator.com/item?id=50733633 | https://codefloe.com/yeikoff/pipiti | 2026-12-02T18:42:39Z | no | regex |
-| https://news.ycombinator.com/item?id=50644420 | https://github.com/editide/pintura | 2026-11-25T16:47:29Z | no | regex |
 | https://news.ycombinator.com/item?id=50733633 | https://codefloe.com/yeikoff/pipiti | 2026-12-02T18:42:39Z | no | regex |
-| https://news.ycombinator.com/item?id=50667771 | https://www.business-standard.com/immigration/ibm-ends-us-visa-sponsorship-india-workers-face-80-pay-cut-or-job-loss-126112600191_1.html | 2026-11-27T15:05:17Z | no | regex |
 
-_Last updated: 2026-12-10T06:52:21.365324Z_
+_Last updated: 2026-12-13T00:06:10.343525Z_
 <!-- HN_TABLE_END -->
 
 ## GitHub Actions

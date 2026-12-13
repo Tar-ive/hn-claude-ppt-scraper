@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-10T06:52:14.891329Z",
+  "generated_at": "2026-12-13T00:06:05.155953Z",
   "count": 30,
   "results": [
+    {
+      "id": "50844617",
+      "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
+      "url": "https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure",
+      "dt": "2026-12-10T21:16:05",
+      "points": 0,
+      "submitter": null,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50844617",
+      "numComments": 0
+    },
     {
       "id": "50807128",
       "title": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
@@ -290,16 +300,6 @@
       "points": 0,
       "submitter": null,
       "commentsUrl": "https://news.ycombinator.com/item?id=50155172",
-      "numComments": 0
-    },
-    {
-      "id": "50132839",
-      "title": "Artie (YC S23) Is Hiring Enterprise AES and Senior Engineers",
-      "url": "https://www.artie.com/careers",
-      "dt": "2026-10-17T17:02:50",
-      "points": 0,
-      "submitter": null,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50132839",
       "numComments": 0
     }
   ]

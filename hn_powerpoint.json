@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T06:52:20.100620Z",
-  "count": 4,
+  "generated_at": "2026-12-13T00:06:09.423202Z",
+  "count": 2,
   "results": [
     {
       "id": "50733633",
@@ -17,20 +17,6 @@
       "pptx_present": false
     },
     {
-      "id": "50644420",
-      "title": "Show HN: Pintura \u2013 YAML Slides for agents to edit and humans to review",
-      "url": "https://github.com/editide/pintura",
-      "points": 1,
-      "submitter": "danielochoa0620",
-      "dt": "2026-11-25T16:47:29Z",
-      "commentsUrl": "https://news.ycombinator.com/item?id=50644420",
-      "numComments": 0,
-      "queryName": "claude_powerpoint",
-      "query": "claude powerpoint",
-      "match_mode": "regex",
-      "pptx_present": false
-    },
-    {
       "id": "50733633",
       "title": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane",
       "url": "https://codefloe.com/yeikoff/pipiti",
@@ -41,20 +27,6 @@
       "numComments": 2,
       "queryName": "claude_powerpoint_skill",
       "query": "claude powerpoint skill",
-      "match_mode": "regex",
-      "pptx_present": false
-    },
-    {
-      "id": "50667771",
-      "title": "IBM ends US visa sponsorship; India workers face 80% pay cut or job loss",
-      "url": "https://www.business-standard.com/immigration/ibm-ends-us-visa-sponsorship-india-workers-face-80-pay-cut-or-job-loss-126112600191_1.html",
-      "points": 6,
-      "submitter": "kamaraju",
-      "dt": "2026-11-27T15:05:17Z",
-      "commentsUrl": "https://news.ycombinator.com/item?id=50667771",
-      "numComments": 1,
-      "queryName": "visa_support",
-      "query": "visa sponsorship",
       "match_mode": "regex",
       "pptx_present": false
     }
