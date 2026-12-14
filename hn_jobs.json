@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-13T00:06:05.155953Z",
+  "generated_at": "2026-12-14T05:03:31.875086Z",
   "count": 30,
   "results": [
+    {
+      "id": "50881178",
+      "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+      "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+      "dt": "2026-12-13T21:00:31",
+      "points": 0,
+      "submitter": null,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50881178",
+      "numComments": 0
+    },
     {
       "id": "50844617",
       "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
@@ -290,16 +300,6 @@
       "points": 0,
       "submitter": null,
       "commentsUrl": "https://news.ycombinator.com/item?id=50164991",
-      "numComments": 0
-    },
-    {
-      "id": "50155172",
-      "title": "Evidence (YC S21) Is Hiring Software Engineers",
-      "url": "https://evidence.dev/jobs",
-      "dt": "2026-10-19T17:21:33",
-      "points": 0,
-      "submitter": null,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50155172",
       "numComments": 0
     }
   ]
