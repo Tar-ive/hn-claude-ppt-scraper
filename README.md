@@ -58,10 +58,9 @@ python filter_results.py --in hn_queries.json --out hn_powerpoint.json --mode ll
 <!-- HN_TABLE_START -->
 | HN link | App/External link | Posted | PPTX present | Match mode |
 |---|---|---|---|---|
-| https://news.ycombinator.com/item?id=50733633 | https://codefloe.com/yeikoff/pipiti | 2026-12-02T18:42:39Z | no | regex |
-| https://news.ycombinator.com/item?id=50733633 | https://codefloe.com/yeikoff/pipiti | 2026-12-02T18:42:39Z | no | regex |
+| (none) | | | | |
 
-_Last updated: 2026-12-17T07:16:54.669056Z_
+_Last updated: 2026-12-17T23:38:05.571437Z_
 <!-- HN_TABLE_END -->
 
 ## GitHub Actions

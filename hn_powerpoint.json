@@ -1,34 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:16:53.459023Z",
-  "count": 2,
-  "results": [
-    {
-      "id": "50733633",
-      "title": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane",
-      "url": "https://codefloe.com/yeikoff/pipiti",
-      "points": 6,
-      "submitter": "iglesiastj",
-      "dt": "2026-12-02T18:42:39Z",
-      "commentsUrl": "https://news.ycombinator.com/item?id=50733633",
-      "numComments": 2,
-      "queryName": "claude_powerpoint",
-      "query": "claude powerpoint",
-      "match_mode": "regex",
-      "pptx_present": false
-    },
-    {
-      "id": "50733633",
-      "title": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane",
-      "url": "https://codefloe.com/yeikoff/pipiti",
-      "points": 6,
-      "submitter": "iglesiastj",
-      "dt": "2026-12-02T18:42:39Z",
-      "commentsUrl": "https://news.ycombinator.com/item?id=50733633",
-      "numComments": 2,
-      "queryName": "claude_powerpoint_skill",
-      "query": "claude powerpoint skill",
-      "match_mode": "regex",
-      "pptx_present": false
-    }
-  ]
+  "generated_at": "2026-12-17T23:38:05.092483Z",
+  "count": 0,
+  "results": []
 }

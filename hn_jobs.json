@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-12-17T07:16:50.311735Z",
+  "generated_at": "2026-12-17T23:38:01.752686Z",
   "count": 30,
   "results": [
+    {
+      "id": "50942629",
+      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+      "url": "https://www.workatastartup.com/jobs/131519",
+      "dt": "2026-12-17T21:00:10",
+      "points": 0,
+      "submitter": null,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50942629",
+      "numComments": 0
+    },
+    {
+      "id": "50938786",
+      "title": "Tasklet (YC P26) Is Hiring for Customer Success in SF",
+      "url": "https://tasklet.ai/careers/customer-success-engineer",
+      "dt": "2026-12-17T17:00:14",
+      "points": 0,
+      "submitter": null,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50938786",
+      "numComments": 0
+    },
     {
       "id": "50922351",
       "title": "Statular (YC S23) Is Hiring a Founding Engineer",
@@ -280,26 +300,6 @@
       "points": 0,
       "submitter": null,
       "commentsUrl": "https://news.ycombinator.com/item?id=50300643",
-      "numComments": 0
-    },
-    {
-      "id": "50280824",
-      "title": "Nango (YC W23) Is Hiring Across Eng, FDE, Marketing, DevRel",
-      "url": "https://nango.dev/careers",
-      "dt": "2026-10-28T21:00:06",
-      "points": 0,
-      "submitter": null,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50280824",
-      "numComments": 0
-    },
-    {
-      "id": "50276779",
-      "title": "Converge (YC S23) Is Hiring a Founding Platform Engineer",
-      "url": "https://www.runconverge.com/careers/founding-platform-engineer",
-      "dt": "2026-10-28T17:00:24",
-      "points": 0,
-      "submitter": null,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50276779",
       "numComments": 0
     }
   ]
