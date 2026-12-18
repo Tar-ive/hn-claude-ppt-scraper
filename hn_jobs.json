@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-17T23:38:01.752686Z",
+  "generated_at": "2026-12-18T18:06:07.759985Z",
   "count": 30,
   "results": [
+    {
+      "id": "50950255",
+      "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+      "url": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
+      "dt": "2026-12-18T12:01:11",
+      "points": 0,
+      "submitter": null,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50950255",
+      "numComments": 0
+    },
     {
       "id": "50942629",
       "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
@@ -290,16 +300,6 @@
       "points": 0,
       "submitter": null,
       "commentsUrl": "https://news.ycombinator.com/item?id=50339827",
-      "numComments": 0
-    },
-    {
-      "id": "50300643",
-      "title": "Wasmer (YC S19) Is Hiring OS/Hypervisor Experts in Europe",
-      "url": "https://www.workatastartup.com/jobs/98722",
-      "dt": "2026-10-30T07:00:35",
-      "points": 0,
-      "submitter": null,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50300643",
       "numComments": 0
     }
   ]

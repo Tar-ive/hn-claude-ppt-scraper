@@ -60,7 +60,7 @@ python filter_results.py --in hn_queries.json --out hn_powerpoint.json --mode ll
 |---|---|---|---|---|
 | (none) | | | | |
 
-_Last updated: 2026-12-17T23:38:05.571437Z_
+_Last updated: 2026-12-18T18:06:11.408773Z_
 <!-- HN_TABLE_END -->
 
 ## GitHub Actions
