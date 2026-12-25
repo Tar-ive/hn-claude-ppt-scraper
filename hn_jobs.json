@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-25T02:33:23.746553Z",
+  "generated_at": "2026-12-25T10:27:48.013618Z",
   "count": 30,
   "results": [
+    {
+      "id": "51046929",
+      "title": "CollectWise (YC F24) Is Hiring",
+      "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
+      "dt": "2026-12-25T07:01:20",
+      "points": 0,
+      "submitter": null,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51046929",
+      "numComments": 0
+    },
     {
       "id": "51034329",
       "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
@@ -290,16 +300,6 @@
       "points": 0,
       "submitter": null,
       "commentsUrl": "https://news.ycombinator.com/item?id=50354582",
-      "numComments": 0
-    },
-    {
-      "id": "50350924",
-      "title": "Sava Trust (YC F25) Is Hiring a Founding Engineer in NYC",
-      "url": "https://www.ycombinator.com/companies/sava-trust-company/jobs",
-      "dt": "2026-11-03T12:01:01",
-      "points": 0,
-      "submitter": null,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50350924",
       "numComments": 0
     }
   ]
