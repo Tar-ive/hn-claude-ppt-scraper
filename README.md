@@ -60,7 +60,7 @@ python filter_results.py --in hn_queries.json --out hn_powerpoint.json --mode ll
 |---|---|---|---|---|
 | https://news.ycombinator.com/item?id=51029657 |  | 2026-12-23T22:10:33Z | no | regex |
 
-_Last updated: 2026-12-26T02:58:44.880842Z_
+_Last updated: 2026-12-26T09:54:49.184521Z_
 <!-- HN_TABLE_END -->
 
 ## GitHub Actions
