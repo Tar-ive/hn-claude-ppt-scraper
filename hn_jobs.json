@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-26T09:54:43.870042Z",
+  "generated_at": "2026-12-26T20:52:08.905976Z",
   "count": 30,
   "results": [
+    {
+      "id": "51060154",
+      "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+      "url": "https://9mothers.com/careers",
+      "dt": "2026-12-26T12:00:09",
+      "points": 0,
+      "submitter": null,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51060154",
+      "numComments": 0
+    },
     {
       "id": "51046929",
       "title": "CollectWise (YC F24) Is Hiring",
@@ -290,16 +300,6 @@
       "points": 0,
       "submitter": null,
       "commentsUrl": "https://news.ycombinator.com/item?id=50381512",
-      "numComments": 0
-    },
-    {
-      "id": "50354582",
-      "title": "Ashby (YC W19) Is Hiring EMs",
-      "url": "https://www.ashbyhq.com/careers?ashby_jid=695b1ce6-c375-4fad-94ef-61b50a3fbd28&utm_source=hn",
-      "dt": "2026-11-03T17:00:53",
-      "points": 0,
-      "submitter": null,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50354582",
       "numComments": 0
     }
   ]
