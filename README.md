@@ -61,7 +61,7 @@ python filter_results.py --in hn_queries.json --out hn_powerpoint.json --mode ll
 | https://news.ycombinator.com/item?id=51077510 | https://yernur.vercel.app/ | 2026-12-27T19:55:07Z | no | regex |
 | https://news.ycombinator.com/item?id=51029657 |  | 2026-12-23T22:10:33Z | no | regex |
 
-_Last updated: 2026-12-27T23:50:46.538515Z_
+_Last updated: 2026-12-28T06:24:40.083076Z_
 <!-- HN_TABLE_END -->
 
 ## GitHub Actions
