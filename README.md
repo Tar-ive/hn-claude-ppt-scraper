@@ -59,9 +59,10 @@ python filter_results.py --in hn_queries.json --out hn_powerpoint.json --mode ll
 | HN link | App/External link | Posted | PPTX present | Match mode |
 |---|---|---|---|---|
 | https://news.ycombinator.com/item?id=51077510 | https://yernur.vercel.app/ | 2026-12-27T19:55:07Z | no | regex |
+| https://news.ycombinator.com/item?id=51121758 | https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline | 2026-12-30T17:52:33Z | no | regex |
 | https://news.ycombinator.com/item?id=51029657 |  | 2026-12-23T22:10:33Z | no | regex |
 
-_Last updated: 2026-12-30T15:05:58.560170Z_
+_Last updated: 2026-12-30T21:20:50.510268Z_
 <!-- HN_TABLE_END -->
 
 ## GitHub Actions
