@@ -62,7 +62,7 @@ python filter_results.py --in hn_queries.json --out hn_powerpoint.json --mode ll
 | https://news.ycombinator.com/item?id=51121758 | https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline | 2026-12-30T17:52:33Z | no | regex |
 | https://news.ycombinator.com/item?id=51029657 |  | 2026-12-23T22:10:33Z | no | regex |
 
-_Last updated: 2026-12-31T10:50:42.776206Z_
+_Last updated: 2026-12-31T18:43:16.433656Z_
 <!-- HN_TABLE_END -->
 
 ## GitHub Actions
