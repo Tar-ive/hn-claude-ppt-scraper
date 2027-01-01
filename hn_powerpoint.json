@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:31:47.290599Z",
+  "generated_at": "2027-01-01T08:15:53.032754Z",
   "count": 3,
   "results": [
     {
@@ -20,11 +20,11 @@
       "id": "51121758",
       "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
       "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-      "points": 363,
+      "points": 364,
       "submitter": "duhast",
       "dt": "2026-12-30T17:52:33Z",
       "commentsUrl": "https://news.ycombinator.com/item?id=51121758",
-      "numComments": 315,
+      "numComments": 321,
       "queryName": "visa_support",
       "query": "visa sponsorship",
       "match_mode": "regex",
