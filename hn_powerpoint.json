@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T03:28:03.699272Z",
+  "generated_at": "2027-01-02T11:28:13.606282Z",
   "count": 3,
   "results": [
     {
@@ -24,7 +24,7 @@
       "submitter": "duhast",
       "dt": "2026-12-30T17:52:33Z",
       "commentsUrl": "https://news.ycombinator.com/item?id=51121758",
-      "numComments": 325,
+      "numComments": 326,
       "queryName": "visa_support",
       "query": "visa sponsorship",
       "match_mode": "regex",
